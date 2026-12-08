@@ -49,3 +49,8 @@ A long-tenure, two-year-contract customer returned about 0.15.
 - Tune the decision threshold
 - Try other models and feature engineering
 - Connect the API to a Node.js/Express backend
+
+
+## Example
+![API demo](images/api-demo.png)
+
